@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ejemplo corregido accesible</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Skip link -->
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <main id="contenido">
+
+        <!-- Sección semántica -->
+        <section aria-labelledby="articulos-populares">
+            <h1 id="articulos-populares">Artículos populares</h1>
+
+            <!-- Artículo 1 -->
+            <article>
+                <a href="#" class="card-link">
+                    <img src="imagenes/ordenador_acer.avif"
+                        alt="Portátil Acer color gris oscuro, modelo mostrado en la oferta">
+
+                    <p>
+                        El Acer Aspire Go 15 ofrece un equilibrio perfecto entre potencia y portabilidad.
+                        Con un procesador AMD Ryzen 7, 32 GB de RAM y SSD de 1 TB, garantiza un rendimiento fluido para
+                        trabajo, estudio y uso diario.
+                        Su pantalla 15,6" Full HD brinda una imagen nítida y cómoda gracias a Acer BlueLightShield.
+                        Ligero, práctico y con Windows 11 Home.
+                    </p>
+                </a>
+            </article>
+
+            <!-- Artículo 2 -->
+            <article>
+                <a href="#" class="card-link">
+                    <img src="imagenes/auriculares.jpg"
+                        alt="Auriculares inalámbricos BERIBES de diadema en color negro">
+
+                    <p>
+                        Los BERIBES Bluetooth son auriculares inalámbricos con 6 modos de ecualización,
+                        ideales para música, llamadas y uso diario.
+                        Ofrecen hasta 65 horas de autonomía, Bluetooth 5.3, drivers de 40 mm y un diseño ergonómico con
+                        almohadillas acolchadas para máxima comodidad.
+                    </p>
+                </a>
+            </article>
+
+        </section>
+
+        <!-- Noticias -->
+        <section aria-labelledby="noticias-recientes">
+            <h2 id="noticias-recientes">Noticias recientes</h2>
+
+            <ul>
+                <li><a href="#">La Unión Europea impulsa una nueva ley para regular la inteligencia artificial</a></li>
+                <li><a href="#">Descubren un avance clave en baterías que multiplica la autonomía de los dispositivos</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 TecnoShop</p>
+    </footer>
+
+</body>
+
+</html>
